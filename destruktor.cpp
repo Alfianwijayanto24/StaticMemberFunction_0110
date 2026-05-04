@@ -14,3 +14,21 @@ public:
     void isiData();
 };
 
+angka::angka(int i){ // Constructor
+    panjang = i;
+    arr = new int[i];
+    // ... (lanjutan alokasi memori)
+}
+angka::angka(int i){ // Constructor
+    panjang = i;
+    arr = new int[i];
+    isiData();
+}
+
+angka::~angka(){ // Destructor
+    cout << endl;
+    cetakData();
+    delete[] arr;
+    cout << "Alamat Array Sudah Dilepaskan" << endl;
+}
+
